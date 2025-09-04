@@ -13,7 +13,7 @@ function reverse(str){
 }
 
 function contains(str, substr){
-if(typeof str !== "string" || typeof substr !== "string " || str.length === 0 || substr.length === 0) return "Invalid Input" 
+if(typeof str !== "string" || typeof substr !== "string" || str.length === 0 || substr.length === 0) return "Invalid Input" ;
  return str.includes(substr);
 }
 
